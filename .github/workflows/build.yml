@@ -11,8 +11,6 @@ on:
         description: "Recompilar mesmo se a release já existir neste repositório"
         type: boolean
         default: false
-  schedule:
-    - cron: "0 6 * * *"
 
 permissions:
   contents: write
